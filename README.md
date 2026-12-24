@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Task 3: Motion Design over an AI Avatar Voiceover
+=======
+]# Task 3: Motion Design over an AI Avatar Voiceover
+>>>>>>> eda7834 (Final)
 ---
 ## Description
 Turns a plain talking-head avatar video into a finished **motion-graphics video** using **Python**, **Whisper** and **HyperFrames**. Every graphic and caption is timed to the **spoken word** it supports, so the visuals land exactly when the presenter says them.
@@ -150,4 +154,8 @@ For the vertical video, use `cd hf-port` instead.
 - Code-generated video compositions with HTML and GSAP
 - Designing one storyboard for multiple aspect ratios
 - Layered sound design: music, whooshes and ticks
+<<<<<<< HEAD
 - Building a reusable template for repeat video production
+=======
+- Building a reusable template for repeat video production
+>>>>>>> eda7834 (Final)
