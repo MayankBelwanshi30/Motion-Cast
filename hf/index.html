@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root { --ground:#000000; --panel:#000000; --ink:#FFFFFF; --mute:#AFAFAF; --good:#06C167; --warn:#FFC043; --blue:#276EF1; --font:'Inter'; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:var(--ground); }
+#root { position:relative; width:100%; height:100%; font-family:var(--font); color:var(--ink); }
+#bg { position:absolute; inset:0; background:#000; }
+#vbox { position:absolute; left:0px; top:0px; width:1080px; height:1080px; overflow:hidden; }
+#vwrap { position:absolute; inset:0; transform-origin:50% 35%; }
+#avatar { position:absolute; left:0; top:0; width:1080px; height:1080px; object-fit:cover; }
+#vfade { position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(90deg, transparent 78%, var(--ground) 100%), linear-gradient(180deg, transparent 62%, rgba(0,0,0,.85) 100%); }
+#panel { position:absolute; left:1080px; top:0px; width:840px; height:1080px; }
+#brand { position:absolute; left:80px; top:70px; font-weight:700; font-size:25px; letter-spacing:0; color:var(--mute); }
+#brand b { color:var(--ink); }
+#bartrack { position:absolute; left:80px; right:80px; bottom:70px; height:4px; background:rgba(255,255,255,.08); border-radius:2px; }
+#bar { position:absolute; inset:0; background:var(--ink); transform-origin:0 50%; border-radius:2px; }
+.beat { position:absolute; left:1080px; top:0px; width:840px; height:1080px; }
+.beat-in { position:absolute; left:80px; right:80px; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; gap:27px; }
+.kicker { font-weight:700; font-size:27px; letter-spacing:0; color:var(--accent); }
+.title { font-weight:900; font-size:95px; line-height:1.0; letter-spacing:-.03em; }
+.title em { font-style:normal; color:var(--accent); }
+.stat { display:flex; align-items:baseline; gap:8px; font-weight:900; color:var(--accent); }
+.stat .num { font-size:237px; line-height:.9; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.stat .unit { font-size:112px; }
+.label { font-weight:400; font-size:37px; color:var(--mute); line-height:1.3; }
+.chip { display:flex; align-items:center; gap:18px; padding:22px 32px; border-radius:12px; background:#1A1A1A; font-weight:700; font-size:45px; }
+.chip svg { color:var(--accent); flex:none; }
+.icons { display:flex; gap:27px; }
+.icell { flex:1; display:flex; flex-direction:column; align-items:center; gap:12px; padding:32px 0; border-radius:12px; background:#1A1A1A; color:var(--accent); }
+.icell span { color:var(--ink); font-weight:700; font-size:35px; }
+.chart .grid { stroke:rgba(255,255,255,.15); stroke-width:2; }
+.versus { display:flex; gap:27px; }
+.vs { flex:1; display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:35px; border-radius:12px; background:#1A1A1A; }
+.vs b { font-size:50px; font-weight:900; }
+.vs.good { color:var(--good); } .vs.bad { color:#FF6B6B; }
+.squeeze .sq-label { font-weight:700; font-size:35px; color:var(--mute); margin-bottom:12px; }
+.sq-track { height:32px; border-radius:13px; background:#262626; overflow:hidden; }
+.sq-fill { height:100%; background:var(--accent); transform-origin:0 50%; }
+.arrow { display:flex; flex-wrap:wrap; align-items:center; gap:18px; font-weight:900; font-size:72px; letter-spacing:-.02em; }
+.arrow .from { color:var(--mute); text-decoration:line-through; text-decoration-thickness:4px; }
+.arrow .arr { color:var(--mute); }
+.arrow .to { color:var(--accent); }
+.cap { position:absolute; left:0px; width:1080px; bottom:70px; text-align:center; overflow:visible; }
+.cap-in { display:inline-block; max-width:960px; padding:8px 20px; border-radius:8px; background:rgba(0,0,0,.72);
+  font-weight:900; font-size:58px; line-height:1.15; letter-spacing:-.01em; }
+.cap .em { color:var(--warn); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="76.09" data-width="1920" data-height="1080">
+  <div id="bg"></div>
+  <div id="vbox"><div id="vwrap">
+    <video id="avatar" class="clip" src="assets/avatar.mp4" data-start="0" data-duration="76.09" data-track-index="0" data-has-audio="true" playsinline></video>
+  </div><div id="vfade"></div></div>
+  <div id="panel" data-layout-ignore>
+    <div id="brand"><b>India's Banks</b> · Sector brief</div>
+    <div id="bartrack"><div id="bar"></div></div>
+  </div>
+  <div id="b0" class="beat clip" data-start="-0.25" data-duration="6.03" data-track-index="2" style="--accent:var(--good)"><div id="b0in" class="beat-in"><div id="b0i0" class="kicker">Indian banking</div><div id="b0i1" class="title">Boring?</div><div id="b0i2" class="title">One of the biggest <em>comebacks</em> in decades.</div></div></div><div id="b1" class="beat clip" data-start="5.83" data-duration="3.97" data-track-index="2" style="--accent:var(--good)"><div id="b1in" class="beat-in"><div id="b1i0" class="kicker">Remember</div><div id="b1i1" class="arrow"><span id="b1i1a" class="from">Bad-loan crisis</span><span class="arr">→</span><span id="b1i1b" class="to">Over.</span></div></div></div><div id="b2" class="beat clip" data-start="9.85" data-duration="6.59" data-track-index="2" style="--accent:var(--good)"><div id="b2in" class="beat-in"><div id="b2i0" class="kicker">Gross NPAs · 10-year low</div><div id="b2i1" class="stat"><span class="num" data-to="2.8" data-dec="1">0</span><span class="unit">%</span></div><svg id="b2i2" class="chart" viewBox="-10 -10 620 250" width="600" height="240"><path class="grid" d="M0,220 H600"/><path id="b2i2p" d="M0,20 L100,58 L200,74 L300,90 L400,116 L500,150 L600,170" fill="none" stroke="var(--good)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><circle id="b2i2d" cx="600" cy="170" r="10" fill="var(--good)"/></svg><div id="b2i3" class="label">A massive cleanup of the system</div></div></div><div id="b3" class="beat clip" data-start="18.13" data-duration="7.75" data-track-index="2" style="--accent:var(--good)"><div id="b3in" class="beat-in"><div id="b3i0" class="kicker">Credit demand is exploding</div><div id="b3i1" class="icons"><div id="b3i1c0" class="icell"><svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Homes</span></div><div id="b3i1c1" class="icell"><svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16h14M3 13l2-6h14l2 6v5h-3v-2H6v2H3z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg><span>Cars</span></div><div id="b3i1c2" class="icell"><svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg><span>Business</span></div></div><div id="b3i2" class="stat"><span class="num" data-to="15" data-dec="0">0</span><span class="unit">%</span></div><div id="b3i3" class="label">Loan growth, close to</div></div></div><div id="b4" class="beat clip" data-start="26.37" data-duration="7.75" data-track-index="2" style="--accent:var(--good)"><div id="b4in" class="beat-in"><div id="b4i0" class="kicker">Record profits, risk in check</div><div id="b4i1" class="chip"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span>State Bank of India</span></div><div id="b4i2" class="chip"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span>ICICI Bank</span></div><div id="b4i3" class="chip"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg><span>Axis Bank</span></div><div id="b4i4" class="label">Reporting record profits</div></div></div><div id="b5" class="beat clip" data-start="34.17" data-duration="4.79" data-track-index="2" style="--accent:var(--warn)"><div id="b5in" class="beat-in"><div id="b5i0" class="title">Sounds perfect?</div><div id="b5i1" class="title">Here's the <em>twist.</em></div></div></div><div id="b6" class="beat clip" data-start="39.01" data-duration="10.21" data-track-index="2" style="--accent:var(--warn)"><div id="b6in" class="beat-in"><div id="b6i0" class="kicker">Loans vs savings</div><div id="b6i1" class="versus"><div id="b6i1a" class="vs good"><svg viewBox="0 0 24 24" width="70" height="70" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5 12l7-7 7 7"/></svg><b>Loans</b></div><div id="b6i1b" class="vs bad"><svg viewBox="0 0 24 24" width="70" height="70" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg><b>Savings</b></div></div><div id="b6i2" class="label">Banks now compete hard for deposits</div><div id="b6i3" class="squeeze"><div class="sq-label">Net interest margin</div><div class="sq-track"><div id="b6i3f" class="sq-fill"></div></div></div></div></div><div id="b7" class="beat clip" data-start="49.27" data-duration="4.79" data-track-index="2" style="--accent:var(--warn)"><div id="b7in" class="beat-in"><div id="b7i0" class="kicker">The real battle to watch</div><div id="b7i1" class="title">The <em>deposit</em> war.</div></div></div><div id="b8" class="beat clip" data-start="54.11" data-duration="11.77" data-track-index="2" style="--accent:var(--blue)"><div id="b8in" class="beat-in"><div id="b8i0" class="kicker">What matters next</div><div id="b8i1" class="title">Cheapest, most <em>stable</em> deposits.</div><div id="b8i2" class="chip"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>ICICI Bank</span></div><div id="b8i3" class="chip"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Kotak Mahindra Bank</span></div><div id="b8i4" class="label">Better positioned to win</div></div></div><div id="b9" class="beat clip" data-start="65.93" data-duration="10.16" data-track-index="2" style="--accent:var(--blue)"><div id="b9in" class="beat-in"><div id="b9i0" class="kicker">Bottom line</div><div id="b9i1" class="arrow"><span id="b9i1a" class="from">Cleaning up</span><span class="arr">→</span><span id="b9i1b" class="to">Earning big</span></div><div id="b9i2" class="label">The backbone of India&#x27;s growth story</div></div></div>
+  <div id="c0" class="cap clip" data-start="0.15" data-duration="1.02" data-track-index="3"><div class="cap-in"><span id="c0w0" class="w">Everyone</span> <span id="c0w1" class="w">thinks</span> <span id="c0w2" class="w">banking</span> <span id="c0w3" class="w">is</span> </div></div><div id="c1" class="cap clip" data-start="1.17" data-duration="0.45" data-track-index="3"><div class="cap-in"><span id="c1w0" class="w em">boring,</span> </div></div><div id="c2" class="cap clip" data-start="1.77" data-duration="1.08" data-track-index="3"><div class="cap-in"><span id="c2w0" class="w">but</span> <span id="c2w1" class="w">India&#x27;s</span> <span id="c2w2" class="w">banks</span> <span id="c2w3" class="w">just</span> </div></div><div id="c3" class="cap clip" data-start="2.85" data-duration="0.64" data-track-index="3"><div class="cap-in"><span id="c3w0" class="w">pulled</span> <span id="c3w1" class="w">off</span> <span id="c3w2" class="w">one</span> <span id="c3w3" class="w">of</span> </div></div><div id="c4" class="cap clip" data-start="3.49" data-duration="1.44" data-track-index="3"><div class="cap-in"><span id="c4w0" class="w">the</span> <span id="c4w1" class="w">biggest</span> <span id="c4w2" class="w">financial</span> <span id="c4w3" class="w em">comebacks</span> </div></div><div id="c5" class="cap clip" data-start="4.93" data-duration="0.65" data-track-index="3"><div class="cap-in"><span id="c5w0" class="w">in</span> <span id="c5w1" class="w">decades.</span> </div></div><div id="c6" class="cap clip" data-start="6.03" data-duration="0.80" data-track-index="3"><div class="cap-in"><span id="c6w0" class="w">Remember</span> <span id="c6w1" class="w">the</span> <span id="c6w2" class="w">bad</span> <span id="c6w3" class="w">loan</span> </div></div><div id="c7" class="cap clip" data-start="6.83" data-duration="0.45" data-track-index="3"><div class="cap-in"><span id="c7w0" class="w em">crisis?</span> </div></div><div id="c8" class="cap clip" data-start="7.79" data-duration="0.35" data-track-index="3"><div class="cap-in"><span id="c8w0" class="w">Yeah,</span> </div></div><div id="c9" class="cap clip" data-start="8.21" data-duration="0.78" data-track-index="3"><div class="cap-in"><span id="c9w0" class="w">that</span> <span id="c9w1" class="w">era</span> <span id="c9w2" class="w">is</span> <span id="c9w3" class="w">basically</span> </div></div><div id="c10" class="cap clip" data-start="8.99" data-duration="0.47" data-track-index="3"><div class="cap-in"><span id="c10w0" class="w em">over.</span> </div></div><div id="c11" class="cap clip" data-start="10.05" data-duration="0.39" data-track-index="3"><div class="cap-in"><span id="c11w0" class="w">Today,</span> </div></div><div id="c12" class="cap clip" data-start="10.65" data-duration="0.63" data-track-index="3"><div class="cap-in"><span id="c12w0" class="w">bad</span> <span id="c12w1" class="w">loans,</span> </div></div><div id="c13" class="cap clip" data-start="11.31" data-duration="0.80" data-track-index="3"><div class="cap-in"><span id="c13w0" class="w">NPAs</span> <span id="c13w1" class="w">are</span> <span id="c13w2" class="w">at</span> <span id="c13w3" class="w">a</span> </div></div><div id="c14" class="cap clip" data-start="12.11" data-duration="0.81" data-track-index="3"><div class="cap-in"><span id="c14w0" class="w em">10-year</span> <span id="c14w1" class="w">low,</span> </div></div><div id="c15" class="cap clip" data-start="13.13" data-duration="1.08" data-track-index="3"><div class="cap-in"><span id="c15w0" class="w">around</span> <span id="c15w1" class="w em">2.8%.</span> </div></div><div id="c16" class="cap clip" data-start="14.21" data-duration="1.32" data-track-index="3"><div class="cap-in"><span id="c16w0" class="w">That&#x27;s</span> <span id="c16w1" class="w">a</span> <span id="c16w2" class="w">massive</span> <span id="c16w3" class="w">cleanup</span> </div></div><div id="c17" class="cap clip" data-start="15.53" data-duration="0.75" data-track-index="3"><div class="cap-in"><span id="c17w0" class="w">of</span> <span id="c17w1" class="w">the</span> <span id="c17w2" class="w">system.</span> </div></div><div id="c18" class="cap clip" data-start="16.69" data-duration="0.76" data-track-index="3"><div class="cap-in"><span id="c18w0" class="w">But</span> <span id="c18w1" class="w">that&#x27;s</span> <span id="c18w2" class="w">not</span> <span id="c18w3" class="w">even</span> </div></div><div id="c19" class="cap clip" data-start="17.45" data-duration="0.83" data-track-index="3"><div class="cap-in"><span id="c19w0" class="w">the</span> <span id="c19w1" class="w">exciting</span> <span id="c19w2" class="w">part.</span> </div></div><div id="c20" class="cap clip" data-start="18.33" data-duration="1.21" data-track-index="3"><div class="cap-in"><span id="c20w0" class="w">Credit</span> <span id="c20w1" class="w">demand</span> <span id="c20w2" class="w">is</span> <span id="c20w3" class="w em">exploding.</span> </div></div><div id="c21" class="cap clip" data-start="19.85" data-duration="1.04" data-track-index="3"><div class="cap-in"><span id="c21w0" class="w">People</span> <span id="c21w1" class="w">are</span> <span id="c21w2" class="w">buying</span> <span id="c21w3" class="w">homes,</span> </div></div><div id="c22" class="cap clip" data-start="20.89" data-duration="0.41" data-track-index="3"><div class="cap-in"><span id="c22w0" class="w">cars,</span> </div></div><div id="c23" class="cap clip" data-start="21.53" data-duration="1.67" data-track-index="3"><div class="cap-in"><span id="c23w0" class="w">businesses</span> <span id="c23w1" class="w">are</span> <span id="c23w2" class="w">expanding</span> <span id="c23w3" class="w">fast.</span> </div></div><div id="c24" class="cap clip" data-start="23.59" data-duration="0.84" data-track-index="3"><div class="cap-in"><span id="c24w0" class="w">We&#x27;ve</span> <span id="c24w1" class="w">seen</span> <span id="c24w2" class="w">close</span> <span id="c24w3" class="w">to</span> </div></div><div id="c25" class="cap clip" data-start="24.43" data-duration="1.17" data-track-index="3"><div class="cap-in"><span id="c25w0" class="w em">15%</span> <span id="c25w1" class="w">growth.</span> </div></div><div id="c26" class="cap clip" data-start="26.13" data-duration="1.08" data-track-index="3"><div class="cap-in"><span id="c26w0" class="w">And</span> <span id="c26w1" class="w">the</span> <span id="c26w2" class="w">biggest</span> <span id="c26w3" class="w">banks</span> </div></div><div id="c27" class="cap clip" data-start="27.21" data-duration="0.94" data-track-index="3"><div class="cap-in"><span id="c27w0" class="w">like</span> <span id="c27w1" class="w">State</span> <span id="c27w2" class="w">Bank</span> <span id="c27w3" class="w">of</span> </div></div><div id="c28" class="cap clip" data-start="28.15" data-duration="1.50" data-track-index="3"><div class="cap-in"><span id="c28w0" class="w">India,</span> <span id="c28w1" class="w">ICICI</span> <span id="c28w2" class="w">Bank</span> <span id="c28w3" class="w">and</span> </div></div><div id="c29" class="cap clip" data-start="29.65" data-duration="1.48" data-track-index="3"><div class="cap-in"><span id="c29w0" class="w">Axis</span> <span id="c29w1" class="w">Bank</span> <span id="c29w2" class="w">are</span> <span id="c29w3" class="w">reporting</span> </div></div><div id="c30" class="cap clip" data-start="31.13" data-duration="1.76" data-track-index="3"><div class="cap-in"><span id="c30w0" class="w em">record</span> <span id="c30w1" class="w em">profits</span> <span id="c30w2" class="w">while</span> <span id="c30w3" class="w">keeping</span> </div></div><div id="c31" class="cap clip" data-start="32.89" data-duration="1.29" data-track-index="3"><div class="cap-in"><span id="c31w0" class="w">risks</span> <span id="c31w1" class="w">under</span> <span id="c31w2" class="w">control.</span> </div></div><div id="c32" class="cap clip" data-start="34.37" data-duration="0.90" data-track-index="3"><div class="cap-in"><span id="c32w0" class="w">Sounds</span> <span id="c32w1" class="w">perfect,</span> </div></div><div id="c33" class="cap clip" data-start="35.27" data-duration="0.27" data-track-index="3"><div class="cap-in"><span id="c33w0" class="w">right?</span> </div></div><div id="c34" class="cap clip" data-start="36.01" data-duration="0.49" data-track-index="3"><div class="cap-in"><span id="c34w0" class="w">Well,</span> </div></div><div id="c35" class="cap clip" data-start="36.55" data-duration="0.69" data-track-index="3"><div class="cap-in"><span id="c35w0" class="w">not</span> <span id="c35w1" class="w">quite.</span> </div></div><div id="c36" class="cap clip" data-start="37.65" data-duration="1.01" data-track-index="3"><div class="cap-in"><span id="c36w0" class="w">Here&#x27;s</span> <span id="c36w1" class="w">the</span> <span id="c36w2" class="w em">twist.</span> </div></div><div id="c37" class="cap clip" data-start="39.21" data-duration="1.11" data-track-index="3"><div class="cap-in"><span id="c37w0" class="w">Everyone</span> <span id="c37w1" class="w">wants</span> <span id="c37w2" class="w">loans,</span> </div></div><div id="c38" class="cap clip" data-start="40.75" data-duration="0.98" data-track-index="3"><div class="cap-in"><span id="c38w0" class="w">but</span> <span id="c38w1" class="w">fewer</span> <span id="c38w2" class="w">people</span> <span id="c38w3" class="w">are</span> </div></div><div id="c39" class="cap clip" data-start="41.73" data-duration="0.90" data-track-index="3"><div class="cap-in"><span id="c39w0" class="w">parking</span> <span id="c39w1" class="w">money</span> <span id="c39w2" class="w">in</span> <span id="c39w3" class="w">savings</span> </div></div><div id="c40" class="cap clip" data-start="42.63" data-duration="0.59" data-track-index="3"><div class="cap-in"><span id="c40w0" class="w">accounts.</span> </div></div><div id="c41" class="cap clip" data-start="43.73" data-duration="1.24" data-track-index="3"><div class="cap-in"><span id="c41w0" class="w">So</span> <span id="c41w1" class="w">now</span> <span id="c41w2" class="w">banks</span> <span id="c41w3" class="w">are</span> </div></div><div id="c42" class="cap clip" data-start="44.97" data-duration="1.28" data-track-index="3"><div class="cap-in"><span id="c42w0" class="w">competing</span> <span id="c42w1" class="w">hard</span> <span id="c42w2" class="w">for</span> <span id="c42w3" class="w em">deposits</span> </div></div><div id="c43" class="cap clip" data-start="46.25" data-duration="1.50" data-track-index="3"><div class="cap-in"><span id="c43w0" class="w">and</span> <span id="c43w1" class="w">that&#x27;s</span> <span id="c43w2" class="w">quietly</span> <span id="c43w3" class="w">putting</span> </div></div><div id="c44" class="cap clip" data-start="47.75" data-duration="1.17" data-track-index="3"><div class="cap-in"><span id="c44w0" class="w">pressure</span> <span id="c44w1" class="w">on</span> <span id="c44w2" class="w">their</span> <span id="c44w3" class="w em">margins.</span> </div></div><div id="c45" class="cap clip" data-start="49.47" data-duration="0.90" data-track-index="3"><div class="cap-in"><span id="c45w0" class="w">This</span> <span id="c45w1" class="w">is</span> <span id="c45w2" class="w">the</span> <span id="c45w3" class="w">real</span> </div></div><div id="c46" class="cap clip" data-start="50.37" data-duration="1.40" data-track-index="3"><div class="cap-in"><span id="c46w0" class="w em">battle</span> <span id="c46w1" class="w">to</span> <span id="c46w2" class="w">watch</span> <span id="c46w3" class="w">So</span> </div></div><div id="c47" class="cap clip" data-start="51.77" data-duration="2.47" data-track-index="3"><div class="cap-in"><span id="c47w0" class="w">what</span> <span id="c47w1" class="w">matters</span> <span id="c47w2" class="w">going</span> <span id="c47w3" class="w">forward?</span> </div></div><div id="c48" class="cap clip" data-start="54.31" data-duration="0.83" data-track-index="3"><div class="cap-in"><span id="c48w0" class="w">Not</span> <span id="c48w1" class="w">just</span> <span id="c48w2" class="w">growth,</span> </div></div><div id="c49" class="cap clip" data-start="55.65" data-duration="1.36" data-track-index="3"><div class="cap-in"><span id="c49w0" class="w">but</span> <span id="c49w1" class="w">which</span> <span id="c49w2" class="w">banks</span> <span id="c49w3" class="w">have</span> </div></div><div id="c50" class="cap clip" data-start="57.01" data-duration="1.60" data-track-index="3"><div class="cap-in"><span id="c50w0" class="w">the</span> <span id="c50w1" class="w em">cheapest</span> <span id="c50w2" class="w">and</span> <span id="c50w3" class="w">most</span> </div></div><div id="c51" class="cap clip" data-start="58.61" data-duration="1.03" data-track-index="3"><div class="cap-in"><span id="c51w0" class="w em">stable</span> <span id="c51w1" class="w">deposits.</span> </div></div><div id="c52" class="cap clip" data-start="60.33" data-duration="1.48" data-track-index="3"><div class="cap-in"><span id="c52w0" class="w">Banks</span> <span id="c52w1" class="w">like</span> <span id="c52w2" class="w">ICICI</span> <span id="c52w3" class="w">Bank</span> </div></div><div id="c53" class="cap clip" data-start="61.81" data-duration="1.06" data-track-index="3"><div class="cap-in"><span id="c53w0" class="w">and</span> <span id="c53w1" class="w">Kotak</span> <span id="c53w2" class="w">Mahindra</span> <span id="c53w3" class="w">Bank</span> </div></div><div id="c54" class="cap clip" data-start="62.87" data-duration="1.76" data-track-index="3"><div class="cap-in"><span id="c54w0" class="w">are</span> <span id="c54w1" class="w">better</span> <span id="c54w2" class="w">positioned</span> <span id="c54w3" class="w">to</span> </div></div><div id="c55" class="cap clip" data-start="64.63" data-duration="1.13" data-track-index="3"><div class="cap-in"><span id="c55w0" class="w">win</span> <span id="c55w1" class="w">this</span> <span id="c55w2" class="w">deposit</span> <span id="c55w3" class="w em">war.</span> </div></div><div id="c56" class="cap clip" data-start="66.13" data-duration="0.67" data-track-index="3"><div class="cap-in"><span id="c56w0" class="w">Bottom</span> <span id="c56w1" class="w">line,</span> </div></div><div id="c57" class="cap clip" data-start="67.13" data-duration="1.86" data-track-index="3"><div class="cap-in"><span id="c57w0" class="w">India&#x27;s</span> <span id="c57w1" class="w">banking</span> <span id="c57w2" class="w">sector</span> <span id="c57w3" class="w">has</span> </div></div><div id="c58" class="cap clip" data-start="68.99" data-duration="2.00" data-track-index="3"><div class="cap-in"><span id="c58w0" class="w">moved</span> <span id="c58w1" class="w">from</span> <span id="c58w2" class="w">cleaning</span> <span id="c58w3" class="w">up</span> </div></div><div id="c59" class="cap clip" data-start="70.99" data-duration="1.41" data-track-index="3"><div class="cap-in"><span id="c59w0" class="w">to</span> <span id="c59w1" class="w em">earning</span> <span id="c59w2" class="w em">big.</span> </div></div><div id="c60" class="cap clip" data-start="72.81" data-duration="0.74" data-track-index="3"><div class="cap-in"><span id="c60w0" class="w">And</span> <span id="c60w1" class="w">if</span> <span id="c60w2" class="w">you&#x27;re</span> <span id="c60w3" class="w">betting</span> </div></div><div id="c61" class="cap clip" data-start="73.55" data-duration="1.08" data-track-index="3"><div class="cap-in"><span id="c61w0" class="w">on</span> <span id="c61w1" class="w">India&#x27;s</span> <span id="c61w2" class="w">growth</span> <span id="c61w3" class="w">story,</span> </div></div><div id="c62" class="cap clip" data-start="74.63" data-duration="0.62" data-track-index="3"><div class="cap-in"><span id="c62w0" class="w">this</span> <span id="c62w1" class="w">is</span> <span id="c62w2" class="w">the</span> <span id="c62w3" class="w em">backbone</span> </div></div><div id="c63" class="cap clip" data-start="75.25" data-duration="0.71" data-track-index="3"><div class="cap-in"><span id="c63w0" class="w">powering</span> <span id="c63w1" class="w">it.</span> </div></div>
+  <audio id="music" class="clip" src="assets/music.m4a" data-start="0" data-duration="76.09" data-volume="0.55" data-track-index="5"></audio>
+  <audio id="wh0" class="clip" src="assets/whoosh.wav" data-start="0.05" data-duration="0.6" data-volume="0.35" data-track-index="6"></audio><audio id="wh3" class="clip" src="assets/whoosh.wav" data-start="17.83" data-duration="0.6" data-volume="0.35" data-track-index="6"></audio><audio id="wh5" class="clip" src="assets/whoosh.wav" data-start="33.87" data-duration="0.6" data-volume="0.35" data-track-index="6"></audio><audio id="wh8" class="clip" src="assets/whoosh.wav" data-start="53.81" data-duration="0.6" data-volume="0.35" data-track-index="6"></audio><audio id="wh9" class="clip" src="assets/whoosh.wav" data-start="65.63" data-duration="0.6" data-volume="0.35" data-track-index="6"></audio>
+  <audio id="tk0" class="clip" src="assets/tick.wav" data-start="1.10" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk1" class="clip" src="assets/tick.wav" data-start="3.52" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk2" class="clip" src="assets/tick.wav" data-start="13.06" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk3" class="clip" src="assets/tick.wav" data-start="20.32" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk4" class="clip" src="assets/tick.wav" data-start="20.84" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk5" class="clip" src="assets/tick.wav" data-start="21.48" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk6" class="clip" src="assets/tick.wav" data-start="24.36" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk7" class="clip" src="assets/tick.wav" data-start="27.36" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk8" class="clip" src="assets/tick.wav" data-start="28.52" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk9" class="clip" src="assets/tick.wav" data-start="29.58" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk10" class="clip" src="assets/tick.wav" data-start="34.30" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk11" class="clip" src="assets/tick.wav" data-start="37.58" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk12" class="clip" src="assets/tick.wav" data-start="40.98" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk13" class="clip" src="assets/tick.wav" data-start="50.30" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk14" class="clip" src="assets/tick.wav" data-start="57.28" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk15" class="clip" src="assets/tick.wav" data-start="60.84" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio><audio id="tk16" class="clip" src="assets/tick.wav" data-start="61.88" data-duration="0.12" data-volume="0.18" data-track-index="7"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#b0i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},-0.10);
+tl.fromTo("#b0i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},1.10);
+tl.fromTo("#b0i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},3.52);
+tl.fromTo("#b0in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},5.38);
+tl.fromTo("#bar",{scaleX:-0.0033},{scaleX:0.0799,duration:6.33,ease:"none"},-0.25);
+tl.to("#vwrap",{scale:1.0,duration:.7,ease:"power2.inOut"},-0.25);
+tl.fromTo("#b1i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},5.98);
+tl.fromTo("#b1i1b",{opacity:0,scale:.7},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},8.94);
+tl.fromTo("#b1i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},6.10);
+tl.fromTo("#b1in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},9.40);
+tl.fromTo("#bar",{scaleX:0.0766},{scaleX:0.1327,duration:4.27,ease:"none"},5.83);
+tl.to("#vwrap",{scale:1.06,duration:.7,ease:"power2.inOut"},5.83);
+tl.fromTo("#b2i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},10.00);
+tl.fromTo("#b2i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},13.06);
+(function(){var e=document.querySelector("#b2i1 .num"),o={v:0};tl.fromTo(o,{v:0},{v:2.8,duration:1.2,ease:"power2.out",onUpdate:function(){e.textContent=o.v.toFixed(1)}},13.06);})();
+tl.fromTo("#b2i2p",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:2.2,ease:"power2.inOut"},12.14);
+tl.fromTo("#b2i2d",{scale:0,transformOrigin:"50% 50%"},{scale:1,duration:.4,ease:"back.out(3)"},14.24);
+tl.fromTo("#b2i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},12.04);
+tl.fromTo("#b2i3",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},14.72);
+tl.fromTo("#b2in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},16.04);
+tl.fromTo("#bar",{scaleX:0.1295},{scaleX:0.2200,duration:6.89,ease:"none"},9.85);
+tl.to("#vwrap",{scale:1.0,duration:.7,ease:"power2.inOut"},9.85);
+tl.fromTo("#b3i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},18.28);
+tl.fromTo("#b3i1c0",{opacity:0,y:30,scale:.8},{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.8)"},20.32);
+tl.fromTo("#b3i1c1",{opacity:0,y:30,scale:.8},{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.8)"},20.84);
+tl.fromTo("#b3i1c2",{opacity:0,y:30,scale:.8},{opacity:1,y:0,scale:1,duration:.45,ease:"back.out(1.8)"},21.48);
+tl.fromTo("#b3i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},24.36);
+(function(){var e=document.querySelector("#b3i2 .num"),o={v:0};tl.fromTo(o,{v:0},{v:15,duration:1.2,ease:"power2.out",onUpdate:function(){e.textContent=o.v.toFixed(0)}},24.36);})();
+tl.fromTo("#b3i3",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},24.36);
+tl.fromTo("#b3in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},25.48);
+tl.fromTo("#bar",{scaleX:0.2383},{scaleX:0.3441,duration:8.05,ease:"none"},18.13);
+tl.to("#vwrap",{scale:1.06,duration:.7,ease:"power2.inOut"},18.13);
+tl.fromTo("#b4i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},26.52);
+tl.fromTo("#b4i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},27.36);
+tl.fromTo("#b4i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},28.52);
+tl.fromTo("#b4i3",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},29.58);
+tl.fromTo("#b4i4",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},31.06);
+tl.fromTo("#b4in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},33.72);
+tl.fromTo("#bar",{scaleX:0.3466},{scaleX:0.4524,duration:8.05,ease:"none"},26.37);
+tl.to("#vwrap",{scale:1.0,duration:.7,ease:"power2.inOut"},26.37);
+tl.fromTo("#b5i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},34.30);
+tl.fromTo("#b5i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},37.58);
+tl.fromTo("#b5in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},38.56);
+tl.fromTo("#bar",{scaleX:0.4491},{scaleX:0.5160,duration:5.09,ease:"none"},34.17);
+tl.to("#vwrap",{scale:1.06,duration:.7,ease:"power2.inOut"},34.17);
+tl.fromTo("#b6i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},39.16);
+tl.fromTo("#b6i1a",{opacity:0,x:-40},{opacity:1,x:0,duration:.5,ease:"power3.out"},39.28);
+tl.fromTo("#b6i1b",{opacity:0,x:40},{opacity:1,x:0,duration:.5,ease:"power3.out"},40.98);
+tl.fromTo("#b6i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},39.28);
+tl.fromTo("#b6i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},44.90);
+tl.fromTo("#b6i3f",{scaleX:1},{scaleX:.55,duration:1.6,ease:"power2.inOut"},47.98);
+tl.fromTo("#b6i3",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},47.68);
+tl.fromTo("#b6in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},48.82);
+tl.fromTo("#bar",{scaleX:0.5127},{scaleX:0.6508,duration:10.51,ease:"none"},39.01);
+tl.to("#vwrap",{scale:1.0,duration:.7,ease:"power2.inOut"},39.01);
+tl.fromTo("#b7i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},49.42);
+tl.fromTo("#b7i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},50.30);
+tl.fromTo("#b7in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},53.66);
+tl.fromTo("#bar",{scaleX:0.6475},{scaleX:0.7144,duration:5.09,ease:"none"},49.27);
+tl.to("#vwrap",{scale:1.06,duration:.7,ease:"power2.inOut"},49.27);
+tl.fromTo("#b8i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},54.26);
+tl.fromTo("#b8i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},57.28);
+tl.fromTo("#b8i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},60.84);
+tl.fromTo("#b8i3",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},61.88);
+tl.fromTo("#b8i4",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},63.46);
+tl.fromTo("#b8in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},65.48);
+tl.fromTo("#bar",{scaleX:0.7111},{scaleX:0.8698,duration:12.07,ease:"none"},54.11);
+tl.to("#vwrap",{scale:1.0,duration:.7,ease:"power2.inOut"},54.11);
+tl.fromTo("#b9i0",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},66.08);
+tl.fromTo("#b9i1b",{opacity:0,scale:.7},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},71.52);
+tl.fromTo("#b9i1",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},66.20);
+tl.fromTo("#b9i2",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power3.out"},73.32);
+tl.fromTo("#b9in",{opacity:1},{opacity:0,y:-24,duration:.35,ease:"power2.in"},75.69);
+tl.fromTo("#bar",{scaleX:0.8665},{scaleX:1.0000,duration:10.46,ease:"none"},65.93);
+tl.to("#vwrap",{scale:1.06,duration:.7,ease:"power2.inOut"},65.93);
+tl.fromTo("#c0w0",{opacity:.45},{opacity:1,duration:.08},0.15);
+tl.fromTo("#c0w1",{opacity:.45},{opacity:1,duration:.08},0.42);
+tl.fromTo("#c0w2",{opacity:.45},{opacity:1,duration:.08},0.72);
+tl.fromTo("#c0w3",{opacity:.45},{opacity:1,duration:.08},1.00);
+tl.fromTo("#c1w0",{opacity:.45},{opacity:1,duration:.08},1.22);
+tl.fromTo("#c2w0",{opacity:.45},{opacity:1,duration:.08},1.82);
+tl.fromTo("#c2w1",{opacity:.45},{opacity:1,duration:.08},2.02);
+tl.fromTo("#c2w2",{opacity:.45},{opacity:1,duration:.08},2.46);
+tl.fromTo("#c2w3",{opacity:.45},{opacity:1,duration:.08},2.64);
+tl.fromTo("#c3w0",{opacity:.45},{opacity:1,duration:.08},2.90);
+tl.fromTo("#c3w1",{opacity:.45},{opacity:1,duration:.08},3.14);
+tl.fromTo("#c3w2",{opacity:.45},{opacity:1,duration:.08},3.34);
+tl.fromTo("#c3w3",{opacity:.45},{opacity:1,duration:.08},3.46);
+tl.fromTo("#c4w0",{opacity:.45},{opacity:1,duration:.08},3.54);
+tl.fromTo("#c4w1",{opacity:.45},{opacity:1,duration:.08},3.64);
+tl.fromTo("#c4w2",{opacity:.45},{opacity:1,duration:.08},3.98);
+tl.fromTo("#c4w3",{opacity:.45},{opacity:1,duration:.08},4.52);
+tl.fromTo("#c5w0",{opacity:.45},{opacity:1,duration:.08},4.98);
+tl.fromTo("#c5w1",{opacity:.45},{opacity:1,duration:.08},5.16);
+tl.fromTo("#c6w0",{opacity:.45},{opacity:1,duration:.08},6.08);
+tl.fromTo("#c6w1",{opacity:.45},{opacity:1,duration:.08},6.32);
+tl.fromTo("#c6w2",{opacity:.45},{opacity:1,duration:.08},6.52);
+tl.fromTo("#c6w3",{opacity:.45},{opacity:1,duration:.08},6.70);
+tl.fromTo("#c7w0",{opacity:.45},{opacity:1,duration:.08},6.88);
+tl.fromTo("#c8w0",{opacity:.45},{opacity:1,duration:.08},7.84);
+tl.fromTo("#c9w0",{opacity:.45},{opacity:1,duration:.08},8.26);
+tl.fromTo("#c9w1",{opacity:.45},{opacity:1,duration:.08},8.44);
+tl.fromTo("#c9w2",{opacity:.45},{opacity:1,duration:.08},8.62);
+tl.fromTo("#c9w3",{opacity:.45},{opacity:1,duration:.08},8.72);
+tl.fromTo("#c10w0",{opacity:.45},{opacity:1,duration:.08},9.04);
+tl.fromTo("#c11w0",{opacity:.45},{opacity:1,duration:.08},10.10);
+tl.fromTo("#c12w0",{opacity:.45},{opacity:1,duration:.08},10.70);
+tl.fromTo("#c12w1",{opacity:.45},{opacity:1,duration:.08},10.88);
+tl.fromTo("#c13w0",{opacity:.45},{opacity:1,duration:.08},11.36);
+tl.fromTo("#c13w1",{opacity:.45},{opacity:1,duration:.08},11.82);
+tl.fromTo("#c13w2",{opacity:.45},{opacity:1,duration:.08},11.94);
+tl.fromTo("#c13w3",{opacity:.45},{opacity:1,duration:.08},12.06);
+tl.fromTo("#c14w0",{opacity:.45},{opacity:1,duration:.08},12.16);
+tl.fromTo("#c14w1",{opacity:.45},{opacity:1,duration:.08},12.54);
+tl.fromTo("#c15w0",{opacity:.45},{opacity:1,duration:.08},13.18);
+tl.fromTo("#c15w1",{opacity:.45},{opacity:1,duration:.08},13.38);
+tl.fromTo("#c16w0",{opacity:.45},{opacity:1,duration:.08},14.26);
+tl.fromTo("#c16w1",{opacity:.45},{opacity:1,duration:.08},14.76);
+tl.fromTo("#c16w2",{opacity:.45},{opacity:1,duration:.08},14.84);
+tl.fromTo("#c16w3",{opacity:.45},{opacity:1,duration:.08},15.18);
+tl.fromTo("#c17w0",{opacity:.45},{opacity:1,duration:.08},15.58);
+tl.fromTo("#c17w1",{opacity:.45},{opacity:1,duration:.08},15.74);
+tl.fromTo("#c17w2",{opacity:.45},{opacity:1,duration:.08},15.86);
+tl.fromTo("#c18w0",{opacity:.45},{opacity:1,duration:.08},16.74);
+tl.fromTo("#c18w1",{opacity:.45},{opacity:1,duration:.08},17.02);
+tl.fromTo("#c18w2",{opacity:.45},{opacity:1,duration:.08},17.28);
+tl.fromTo("#c18w3",{opacity:.45},{opacity:1,duration:.08},17.36);
+tl.fromTo("#c19w0",{opacity:.45},{opacity:1,duration:.08},17.50);
+tl.fromTo("#c19w1",{opacity:.45},{opacity:1,duration:.08},17.62);
+tl.fromTo("#c19w2",{opacity:.45},{opacity:1,duration:.08},17.90);
+tl.fromTo("#c20w0",{opacity:.45},{opacity:1,duration:.08},18.38);
+tl.fromTo("#c20w1",{opacity:.45},{opacity:1,duration:.08},18.54);
+tl.fromTo("#c20w2",{opacity:.45},{opacity:1,duration:.08},18.82);
+tl.fromTo("#c20w3",{opacity:.45},{opacity:1,duration:.08},19.06);
+tl.fromTo("#c21w0",{opacity:.45},{opacity:1,duration:.08},19.90);
+tl.fromTo("#c21w1",{opacity:.45},{opacity:1,duration:.08},20.12);
+tl.fromTo("#c21w2",{opacity:.45},{opacity:1,duration:.08},20.26);
+tl.fromTo("#c21w3",{opacity:.45},{opacity:1,duration:.08},20.42);
+tl.fromTo("#c22w0",{opacity:.45},{opacity:1,duration:.08},20.94);
+tl.fromTo("#c23w0",{opacity:.45},{opacity:1,duration:.08},21.58);
+tl.fromTo("#c23w1",{opacity:.45},{opacity:1,duration:.08},21.92);
+tl.fromTo("#c23w2",{opacity:.45},{opacity:1,duration:.08},22.20);
+tl.fromTo("#c23w3",{opacity:.45},{opacity:1,duration:.08},22.62);
+tl.fromTo("#c24w0",{opacity:.45},{opacity:1,duration:.08},23.64);
+tl.fromTo("#c24w1",{opacity:.45},{opacity:1,duration:.08},23.84);
+tl.fromTo("#c24w2",{opacity:.45},{opacity:1,duration:.08},24.00);
+tl.fromTo("#c24w3",{opacity:.45},{opacity:1,duration:.08},24.30);
+tl.fromTo("#c25w0",{opacity:.45},{opacity:1,duration:.08},24.48);
+tl.fromTo("#c25w1",{opacity:.45},{opacity:1,duration:.08},25.08);
+tl.fromTo("#c26w0",{opacity:.45},{opacity:1,duration:.08},26.18);
+tl.fromTo("#c26w1",{opacity:.45},{opacity:1,duration:.08},26.48);
+tl.fromTo("#c26w2",{opacity:.45},{opacity:1,duration:.08},26.62);
+tl.fromTo("#c26w3",{opacity:.45},{opacity:1,duration:.08},26.88);
+tl.fromTo("#c27w0",{opacity:.45},{opacity:1,duration:.08},27.26);
+tl.fromTo("#c27w1",{opacity:.45},{opacity:1,duration:.08},27.48);
+tl.fromTo("#c27w2",{opacity:.45},{opacity:1,duration:.08},27.72);
+tl.fromTo("#c27w3",{opacity:.45},{opacity:1,duration:.08},28.04);
+tl.fromTo("#c28w0",{opacity:.45},{opacity:1,duration:.08},28.20);
+tl.fromTo("#c28w1",{opacity:.45},{opacity:1,duration:.08},28.64);
+tl.fromTo("#c28w2",{opacity:.45},{opacity:1,duration:.08},29.28);
+tl.fromTo("#c28w3",{opacity:.45},{opacity:1,duration:.08},29.56);
+tl.fromTo("#c29w0",{opacity:.45},{opacity:1,duration:.08},29.70);
+tl.fromTo("#c29w1",{opacity:.45},{opacity:1,duration:.08},30.06);
+tl.fromTo("#c29w2",{opacity:.45},{opacity:1,duration:.08},30.36);
+tl.fromTo("#c29w3",{opacity:.45},{opacity:1,duration:.08},30.66);
+tl.fromTo("#c30w0",{opacity:.45},{opacity:1,duration:.08},31.18);
+tl.fromTo("#c30w1",{opacity:.45},{opacity:1,duration:.08},31.96);
+tl.fromTo("#c30w2",{opacity:.45},{opacity:1,duration:.08},32.46);
+tl.fromTo("#c30w3",{opacity:.45},{opacity:1,duration:.08},32.66);
+tl.fromTo("#c31w0",{opacity:.45},{opacity:1,duration:.08},32.94);
+tl.fromTo("#c31w1",{opacity:.45},{opacity:1,duration:.08},33.30);
+tl.fromTo("#c31w2",{opacity:.45},{opacity:1,duration:.08},33.64);
+tl.fromTo("#c32w0",{opacity:.45},{opacity:1,duration:.08},34.42);
+tl.fromTo("#c32w1",{opacity:.45},{opacity:1,duration:.08},34.72);
+tl.fromTo("#c33w0",{opacity:.45},{opacity:1,duration:.08},35.32);
+tl.fromTo("#c34w0",{opacity:.45},{opacity:1,duration:.08},36.06);
+tl.fromTo("#c35w0",{opacity:.45},{opacity:1,duration:.08},36.60);
+tl.fromTo("#c35w1",{opacity:.45},{opacity:1,duration:.08},36.84);
+tl.fromTo("#c36w0",{opacity:.45},{opacity:1,duration:.08},37.70);
+tl.fromTo("#c36w1",{opacity:.45},{opacity:1,duration:.08},38.22);
+tl.fromTo("#c36w2",{opacity:.45},{opacity:1,duration:.08},38.32);
+tl.fromTo("#c37w0",{opacity:.45},{opacity:1,duration:.08},39.26);
+tl.fromTo("#c37w1",{opacity:.45},{opacity:1,duration:.08},39.50);
+tl.fromTo("#c37w2",{opacity:.45},{opacity:1,duration:.08},39.84);
+tl.fromTo("#c38w0",{opacity:.45},{opacity:1,duration:.08},40.80);
+tl.fromTo("#c38w1",{opacity:.45},{opacity:1,duration:.08},41.08);
+tl.fromTo("#c38w2",{opacity:.45},{opacity:1,duration:.08},41.34);
+tl.fromTo("#c38w3",{opacity:.45},{opacity:1,duration:.08},41.60);
+tl.fromTo("#c39w0",{opacity:.45},{opacity:1,duration:.08},41.78);
+tl.fromTo("#c39w1",{opacity:.45},{opacity:1,duration:.08},42.06);
+tl.fromTo("#c39w2",{opacity:.45},{opacity:1,duration:.08},42.34);
+tl.fromTo("#c39w3",{opacity:.45},{opacity:1,duration:.08},42.46);
+tl.fromTo("#c40w0",{opacity:.45},{opacity:1,duration:.08},42.68);
+tl.fromTo("#c41w0",{opacity:.45},{opacity:1,duration:.08},43.78);
+tl.fromTo("#c41w1",{opacity:.45},{opacity:1,duration:.08},43.90);
+tl.fromTo("#c41w2",{opacity:.45},{opacity:1,duration:.08},44.14);
+tl.fromTo("#c41w3",{opacity:.45},{opacity:1,duration:.08},44.80);
+tl.fromTo("#c42w0",{opacity:.45},{opacity:1,duration:.08},45.02);
+tl.fromTo("#c42w1",{opacity:.45},{opacity:1,duration:.08},45.32);
+tl.fromTo("#c42w2",{opacity:.45},{opacity:1,duration:.08},45.74);
+tl.fromTo("#c42w3",{opacity:.45},{opacity:1,duration:.08},45.92);
+tl.fromTo("#c43w0",{opacity:.45},{opacity:1,duration:.08},46.30);
+tl.fromTo("#c43w1",{opacity:.45},{opacity:1,duration:.08},46.96);
+tl.fromTo("#c43w2",{opacity:.45},{opacity:1,duration:.08},47.24);
+tl.fromTo("#c43w3",{opacity:.45},{opacity:1,duration:.08},47.58);
+tl.fromTo("#c44w0",{opacity:.45},{opacity:1,duration:.08},47.80);
+tl.fromTo("#c44w1",{opacity:.45},{opacity:1,duration:.08},48.14);
+tl.fromTo("#c44w2",{opacity:.45},{opacity:1,duration:.08},48.34);
+tl.fromTo("#c44w3",{opacity:.45},{opacity:1,duration:.08},48.46);
+tl.fromTo("#c45w0",{opacity:.45},{opacity:1,duration:.08},49.52);
+tl.fromTo("#c45w1",{opacity:.45},{opacity:1,duration:.08},49.88);
+tl.fromTo("#c45w2",{opacity:.45},{opacity:1,duration:.08},50.00);
+tl.fromTo("#c45w3",{opacity:.45},{opacity:1,duration:.08},50.14);
+tl.fromTo("#c46w0",{opacity:.45},{opacity:1,duration:.08},50.42);
+tl.fromTo("#c46w1",{opacity:.45},{opacity:1,duration:.08},50.74);
+tl.fromTo("#c46w2",{opacity:.45},{opacity:1,duration:.08},50.96);
+tl.fromTo("#c46w3",{opacity:.45},{opacity:1,duration:.08},51.20);
+tl.fromTo("#c47w0",{opacity:.45},{opacity:1,duration:.08},51.82);
+tl.fromTo("#c47w1",{opacity:.45},{opacity:1,duration:.08},53.00);
+tl.fromTo("#c47w2",{opacity:.45},{opacity:1,duration:.08},53.44);
+tl.fromTo("#c47w3",{opacity:.45},{opacity:1,duration:.08},53.70);
+tl.fromTo("#c48w0",{opacity:.45},{opacity:1,duration:.08},54.36);
+tl.fromTo("#c48w1",{opacity:.45},{opacity:1,duration:.08},54.42);
+tl.fromTo("#c48w2",{opacity:.45},{opacity:1,duration:.08},54.66);
+tl.fromTo("#c49w0",{opacity:.45},{opacity:1,duration:.08},55.70);
+tl.fromTo("#c49w1",{opacity:.45},{opacity:1,duration:.08},56.02);
+tl.fromTo("#c49w2",{opacity:.45},{opacity:1,duration:.08},56.36);
+tl.fromTo("#c49w3",{opacity:.45},{opacity:1,duration:.08},56.68);
+tl.fromTo("#c50w0",{opacity:.45},{opacity:1,duration:.08},57.06);
+tl.fromTo("#c50w1",{opacity:.45},{opacity:1,duration:.08},57.40);
+tl.fromTo("#c50w2",{opacity:.45},{opacity:1,duration:.08},58.12);
+tl.fromTo("#c50w3",{opacity:.45},{opacity:1,duration:.08},58.44);
+tl.fromTo("#c51w0",{opacity:.45},{opacity:1,duration:.08},58.66);
+tl.fromTo("#c51w1",{opacity:.45},{opacity:1,duration:.08},59.06);
+tl.fromTo("#c52w0",{opacity:.45},{opacity:1,duration:.08},60.38);
+tl.fromTo("#c52w1",{opacity:.45},{opacity:1,duration:.08},60.70);
+tl.fromTo("#c52w2",{opacity:.45},{opacity:1,duration:.08},60.96);
+tl.fromTo("#c52w3",{opacity:.45},{opacity:1,duration:.08},61.60);
+tl.fromTo("#c53w0",{opacity:.45},{opacity:1,duration:.08},61.86);
+tl.fromTo("#c53w1",{opacity:.45},{opacity:1,duration:.08},62.00);
+tl.fromTo("#c53w2",{opacity:.45},{opacity:1,duration:.08},62.30);
+tl.fromTo("#c53w3",{opacity:.45},{opacity:1,duration:.08},62.58);
+tl.fromTo("#c54w0",{opacity:.45},{opacity:1,duration:.08},62.92);
+tl.fromTo("#c54w1",{opacity:.45},{opacity:1,duration:.08},63.58);
+tl.fromTo("#c54w2",{opacity:.45},{opacity:1,duration:.08},63.92);
+tl.fromTo("#c54w3",{opacity:.45},{opacity:1,duration:.08},64.48);
+tl.fromTo("#c55w0",{opacity:.45},{opacity:1,duration:.08},64.68);
+tl.fromTo("#c55w1",{opacity:.45},{opacity:1,duration:.08},64.88);
+tl.fromTo("#c55w2",{opacity:.45},{opacity:1,duration:.08},65.04);
+tl.fromTo("#c55w3",{opacity:.45},{opacity:1,duration:.08},65.38);
+tl.fromTo("#c56w0",{opacity:.45},{opacity:1,duration:.08},66.18);
+tl.fromTo("#c56w1",{opacity:.45},{opacity:1,duration:.08},66.44);
+tl.fromTo("#c57w0",{opacity:.45},{opacity:1,duration:.08},67.18);
+tl.fromTo("#c57w1",{opacity:.45},{opacity:1,duration:.08},67.56);
+tl.fromTo("#c57w2",{opacity:.45},{opacity:1,duration:.08},67.84);
+tl.fromTo("#c57w3",{opacity:.45},{opacity:1,duration:.08},68.30);
+tl.fromTo("#c58w0",{opacity:.45},{opacity:1,duration:.08},69.04);
+tl.fromTo("#c58w1",{opacity:.45},{opacity:1,duration:.08},69.48);
+tl.fromTo("#c58w2",{opacity:.45},{opacity:1,duration:.08},69.88);
+tl.fromTo("#c58w3",{opacity:.45},{opacity:1,duration:.08},70.70);
+tl.fromTo("#c59w0",{opacity:.45},{opacity:1,duration:.08},71.04);
+tl.fromTo("#c59w1",{opacity:.45},{opacity:1,duration:.08},71.62);
+tl.fromTo("#c59w2",{opacity:.45},{opacity:1,duration:.08},71.98);
+tl.fromTo("#c60w0",{opacity:.45},{opacity:1,duration:.08},72.86);
+tl.fromTo("#c60w1",{opacity:.45},{opacity:1,duration:.08},73.20);
+tl.fromTo("#c60w2",{opacity:.45},{opacity:1,duration:.08},73.28);
+tl.fromTo("#c60w3",{opacity:.45},{opacity:1,duration:.08},73.44);
+tl.fromTo("#c61w0",{opacity:.45},{opacity:1,duration:.08},73.60);
+tl.fromTo("#c61w1",{opacity:.45},{opacity:1,duration:.08},73.76);
+tl.fromTo("#c61w2",{opacity:.45},{opacity:1,duration:.08},74.12);
+tl.fromTo("#c61w3",{opacity:.45},{opacity:1,duration:.08},74.28);
+tl.fromTo("#c62w0",{opacity:.45},{opacity:1,duration:.08},74.68);
+tl.fromTo("#c62w1",{opacity:.45},{opacity:1,duration:.08},74.80);
+tl.fromTo("#c62w2",{opacity:.45},{opacity:1,duration:.08},74.90);
+tl.fromTo("#c62w3",{opacity:.45},{opacity:1,duration:.08},75.00);
+tl.fromTo("#c63w0",{opacity:.45},{opacity:1,duration:.08},75.30);
+tl.fromTo("#c63w1",{opacity:.45},{opacity:1,duration:.08},75.74);
+tl.set({}, {}, 76.09);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

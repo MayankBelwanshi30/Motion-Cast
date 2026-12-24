@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "historyId": "946da6d2-3810-4cc3-8b87-eb9e08f75b8e",
+  "currentRevision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/7a/7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "assets/tick.wav": {
+      "hash": "8a946ad47ac5b13f90c18d54cebeb55659ec4d63843c6ba4373437cd53c63140",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/8a/8a946ad47ac5b13f90c18d54cebeb55659ec4d63843c6ba4373437cd53c63140"
+    },
+    "assets/whoosh.wav": {
+      "hash": "e74b3885d61ec5d38a3c64466e0f2772e7d4e3cefb63dcb92014afbc416932bd",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/e7/e74b3885d61ec5d38a3c64466e0f2772e7d4e3cefb63dcb92014afbc416932bd"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "79825741b0e6e0a8b69040f4faef66e7afdc90ae46c5357dd66b49e88de94a23",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/79/79825741b0e6e0a8b69040f4faef66e7afdc90ae46c5357dd66b49e88de94a23"
+    },
+    "meta.json": {
+      "hash": "8ceacca7567b47e0bc0f94a089895662eff920695fc035209aae9ab03dfa9f50",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/8c/8ceacca7567b47e0bc0f94a089895662eff920695fc035209aae9ab03dfa9f50"
+    },
+    "package.json": {
+      "hash": "346d2f3da82e38c2e1dd4d71153a11c5581f4cd4636ef8a6cae2c32945e8d27c",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/34/346d2f3da82e38c2e1dd4d71153a11c5581f4cd4636ef8a6cae2c32945e8d27c"
+    },
+    "assets/avatar.mp4": {
+      "hash": "fbe1b7bdddc1ada246c2c35bc7216dc001c56566313b22e8848acc0ee75cf4a5",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/fb/fbe1b7bdddc1ada246c2c35bc7216dc001c56566313b22e8848acc0ee75cf4a5"
+    },
+    "assets/music.m4a": {
+      "hash": "f09f79b0ed7e8b7da3509c5374ad5ae2c00cc2b1018e6402d5f2fb9a9880f0db",
+      "content": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/f0/f09f79b0ed7e8b7da3509c5374ad5ae2c00cc2b1018e6402d5f2fb9a9880f0db"
+    }
+  },
+  "revisions": {
+    "921b00af-269f-4c3c-ad73-0940a4a131d6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797846914602,
+      "endedAt": 1797846914604,
+      "files": {
+        "index.html": {
+          "before": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/a8/a83c7743da35ce648c61fe24b9301cb0a99c134513faebde5767eaa40d327a7f",
+          "after": "/Users/pradhumngupta/.cache/hyperframes/history/946da6d2-3810-4cc3-8b87-eb9e08f75b8e/blobs/79/79825741b0e6e0a8b69040f4faef66e7afdc90ae46c5357dd66b49e88de94a23"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+      "id": "064ccd09-4503-4664-bf94-05257886e34c-3"
+    },
+    "revisions": {
+      "921b00af-269f-4c3c-ad73-0940a4a131d6": [
+        {
+          "scope": "full",
+          "id": "064ccd09-4503-4664-bf94-05257886e34c-0",
+          "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port2/frame-00-at-14s.png",
+          "time": 14,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797846922136,
+          "contentHash": "709bf045b54de37e0c30f938c72fab7f01fdddf685112cd5e462e3e5f1b5bbbc",
+          "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+          "inputFingerprint": "0a71d2441a3624ef0930237fc49260424f0d4eafe4f75b844cc786975ecab4a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "064ccd09-4503-4664-bf94-05257886e34c-1",
+          "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port2/frame-01-at-30s.png",
+          "time": 30,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797846922137,
+          "contentHash": "dd117d574eea85aa9a2d530fc66469a5f59f0228ced494428337a55575714d1f",
+          "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+          "inputFingerprint": "0a71d2441a3624ef0930237fc49260424f0d4eafe4f75b844cc786975ecab4a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "064ccd09-4503-4664-bf94-05257886e34c-2",
+          "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port2/frame-02-at-44s.png",
+          "time": 44,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797846922137,
+          "contentHash": "602dd6a6f46ac07a95eb3fad9a118d555b9a73f889cd6968a02833325d65a229",
+          "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+          "inputFingerprint": "0a71d2441a3624ef0930237fc49260424f0d4eafe4f75b844cc786975ecab4a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "064ccd09-4503-4664-bf94-05257886e34c-3",
+          "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port2/frame-03-at-62s.png",
+          "time": 62,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797846922137,
+          "contentHash": "2b5ac4eb680d68b87a45307529ab0fe7a7ffa8fb41339f159fc8956c9f102400",
+          "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6",
+          "inputFingerprint": "0a71d2441a3624ef0930237fc49260424f0d4eafe4f75b844cc786975ecab4a5",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-0",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-00-at-14s.png",
+        "time": 14,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "7559ec69082ffb1d85aec2f3d17c5d3d499fe1cfd294a38de9fb630b57bd4dff",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-1",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-01-at-22s.png",
+        "time": 22,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "bb5f3fbe1d4d11fb3e73b6e9459f2e994e8b3be8e0e2f1278c2079f9c88ff719",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-2",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-02-at-30s.png",
+        "time": 30,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "eb7edfdde2c667efc5cb0c01bc8a92d3f6cc70713975934d67fce3711683abb9",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-3",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-03-at-44s.png",
+        "time": 44,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "a037adfc16180d4d2b02437b0eb3d1f053a6892319d9305430f69c99c9035793",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-4",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-04-at-62s.png",
+        "time": 62,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "5fa0d50e9a4d092d2fec5c3f9de375b74168ba346fde5bbc7c75ab7a403e7f70",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2b82fa22-3bb5-48a3-a059-2ea24a550d7a-5",
+        "image": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/snaps-port/frame-05-at-74s.png",
+        "time": 74,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797846677010,
+        "contentHash": "6b84d3f55a0dc203cf47722c1d2cddc10e258d99d5e8a82639fa617a12234ff3",
+        "revision": null,
+        "inputFingerprint": "d60fe5c8c4f30fa9afd3f2682e75554fdcc7fac1879a8c6370aaa41846ed038b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "e462df14-662a-4875-973e-88e84883ca9a",
+      "completedAt": 1797847025121,
+      "output": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/out/banks_9x16_1080p.mp4",
+      "status": "completed",
+      "revision": "921b00af-269f-4c3c-ad73-0940a4a131d6"
+    },
+    "retainedRevisions": [
+      "921b00af-269f-4c3c-ad73-0940a4a131d6"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

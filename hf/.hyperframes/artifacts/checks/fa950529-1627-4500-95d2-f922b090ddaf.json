@@ -1,0 +1,4487 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 87,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 5.83s and 6.33s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 9.85s and 10.10s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 34.17s and 34.42s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 39.01s and 39.26s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 49.27s and 49.52s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 54.11s and 54.36s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#bar\" for scaleX between 65.93s and 66.18s.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "10 tl.fromTo() calls target \"#bar\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<path> is hidden with stroke-dasharray 1 and stroke-dashoffset 1 on pathLength 1, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#b2i2p",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"1 1.2\" with stroke-dashoffset 1.1), or keep the element visibility:hidden until its draw tween starts."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#b6i3f\" runs from 47.98s to 49.58s, past its enclosing clip's window (39.01s to 49.22s), so it is still animating when the beat ends.",
+        "selector": "#b6i3f",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 49.22s, or extend the enclosing clip's data-duration to cover 49.58s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#bar\" runs from 65.93s to 76.39s, past the composition's 76.09s data-duration, so the animation is cut off before finishing.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten or start the tween earlier so it ends at or before 76.09s, or extend the composition's data-duration to at least 76.39s."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 309 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 74 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b0\"> is a timeline element that contains nested <div id=\"b0in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b0",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b1\"> is a timeline element that contains nested <div id=\"b1in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b2\"> is a timeline element that contains nested <div id=\"b2in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b3\"> is a timeline element that contains nested <div id=\"b3in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b4\"> is a timeline element that contains nested <div id=\"b4in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b5\"> is a timeline element that contains nested <div id=\"b5in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b6\"> is a timeline element that contains nested <div id=\"b6in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b7\"> is a timeline element that contains nested <div id=\"b7in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b8\"> is a timeline element that contains nested <div id=\"b8in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b8",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"b9\"> is a timeline element that contains nested <div id=\"b9in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#b9",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"b9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c0\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c0",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c0\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c2",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c3",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c4",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c5",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c6",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c7\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c7",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c8\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c8",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c8\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c9\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c9",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c9\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c10\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c10",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c11\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c11",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c12\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c12",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c13\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c13",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c13\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c14\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c14",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c14\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c15\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c15",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c15\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c16\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c16",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c16\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c17\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c17",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c17\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c18\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c18",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c18\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c19\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c19",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c19\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c20\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c20",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c20\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c21\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c21",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c21\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c22\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c22",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c22\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c23\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c23",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c23\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c24\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c24",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c24\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c25\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c25",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c25\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c26\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c26",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c26\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c27\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c27",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c27\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c28\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c28",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c28\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c29\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c29",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c29\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c30\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c30",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c30\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c31\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c31",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c31\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c32\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c32",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c32\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c33\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c33",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c33\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c34\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c34",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c34\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c35\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c35",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c35\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c36\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c36",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c36\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c37\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c37",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c37\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c38\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c38",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c38\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c39\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c39",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c39\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c40\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c40",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c40\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c41\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c41",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c41\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c42\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c42",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c42\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c43\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c43",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c43\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c44\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c44",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c44\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c45\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c45",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c45\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c46\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c46",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c46\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c47\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c47",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c47\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c48\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c48",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c48\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c49\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c49",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c49\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c50\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c50",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c50\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c51\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c51",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c51\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c52\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c52",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c52\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c53\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c53",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c53\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c54\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c54",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c54\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c55\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c55",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c55\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c56\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c56",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c56\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c57\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c57",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c57\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c58\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c58",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c58\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c59\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c59",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c59\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c60\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c60",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c60\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c61\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c61",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c61\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c62\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c62",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c62\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c63\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c63",
+        "dataAttributes": {},
+        "sourceFile": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c63\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 21.136,
+        "selector": "#vwrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -32.4,
+          "top": -22.68,
+          "right": 1112.4,
+          "bottom": 1122.12,
+          "width": 1144.8,
+          "height": 1144.8
+        },
+        "containerSelector": "#vbox",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1080,
+          "width": 1080,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 32.4,
+          "right": 32.4,
+          "top": 22.68,
+          "bottom": 42.12
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -32.4,
+          "y": -22.68,
+          "width": 1144.8,
+          "height": 1144.8
+        },
+        "firstSeen": 21.136,
+        "lastSeen": 76.057,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          21.136,
+          38.045,
+          71.863,
+          76.057
+        ]
+      }
+    ],
+    "duration": 76.09,
+    "samples": [
+      4.227,
+      12.682,
+      21.136,
+      29.591,
+      38.045,
+      46.499,
+      54.954,
+      63.408,
+      71.863,
+      76.057
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      4.227,
+      21.136,
+      38.045,
+      54.954,
+      71.863
+    ],
+    "checked": 29,
+    "passed": 29
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 36,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Everyone thinks banking is\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Everyone thinks banking is",
+        "selector": "#c0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 154.28,
+          "y": 931.31,
+          "width": 272.83000000000004,
+          "height": 70
+        },
+        "time": 0.167,
+        "words": 4,
+        "seconds": 1.04,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.127,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.254,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 0.381,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 0.508,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 0.635,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 0.762,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 0.889,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 1.016,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 1.143,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 1.27,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.397,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.524,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"Indian banking\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Indian banking",
+        "selector": "#b0i0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1144,
+          "y": 364.86,
+          "width": 248.05,
+          "height": 26
+        },
+        "time": 0.635,
+        "times": [
+          0.635,
+          6.351,
+          10.162,
+          18.419,
+          26.676,
+          39.379,
+          49.541,
+          54.368,
+          66.182
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 5.462,
+        "elements": [
+          {
+            "selector": "#b0i0",
+            "text": "Indian banking",
+            "fontPx": 22,
+            "time": 0.635,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#b1i0",
+            "text": "Remember",
+            "fontPx": 22,
+            "time": 6.351,
+            "seconds": 3.43
+          },
+          {
+            "selector": "#b2i0",
+            "text": "Gross NPAs · 10-year low",
+            "fontPx": 22,
+            "time": 10.162,
+            "seconds": 6.225
+          },
+          {
+            "selector": "#b3i0",
+            "text": "Credit demand is exploding",
+            "fontPx": 22,
+            "time": 18.419,
+            "seconds": 7.368
+          },
+          {
+            "selector": "#b4i0",
+            "text": "Record profits, risk in check",
+            "fontPx": 22,
+            "time": 26.676,
+            "seconds": 7.368
+          },
+          {
+            "selector": "#b6i0",
+            "text": "Loans vs savings",
+            "fontPx": 22,
+            "time": 39.379,
+            "seconds": 9.781
+          },
+          {
+            "selector": "#b7i0",
+            "text": "The real battle to watch",
+            "fontPx": 22,
+            "time": 49.541,
+            "seconds": 4.446
+          },
+          {
+            "selector": "#b8i0",
+            "text": "What matters next",
+            "fontPx": 22,
+            "time": 54.368,
+            "seconds": 11.433
+          },
+          {
+            "selector": "#b9i0",
+            "text": "Bottom line",
+            "fontPx": 22,
+            "time": 66.182,
+            "seconds": 9.908
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"but India's banks just\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "but India's banks just",
+        "selector": "#c2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 235.89,
+          "y": 931.31,
+          "width": 96.55000000000001,
+          "height": 70
+        },
+        "time": 1.834,
+        "words": 4,
+        "seconds": 1.041,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 1.524,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.651,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.778,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.905,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.032,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.159,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.287,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.414,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.541,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.668,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.795,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 2.922,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.049,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.176,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"pulled off one of\" (4 words) is on screen 0.56 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "pulled off one of",
+        "selector": "#c3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 310.31,
+          "y": 931.31,
+          "width": 178.57999999999998,
+          "height": 70
+        },
+        "time": 2.938,
+        "words": 4,
+        "seconds": 0.564,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 2.668,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.795,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.922,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 3.049,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 3.176,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 3.303,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 3.43,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 3.557,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.684,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.811,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"One of the biggest comebacks in decades.\" (7 words) is on screen 1.90 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "One of the biggest comebacks in decades.",
+        "selector": "#b0i2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1144,
+          "y": 501.41,
+          "width": 655.5799999999999,
+          "height": 244.00000000000006
+        },
+        "time": 4.136,
+        "words": 7,
+        "seconds": 1.897,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 3.811,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.938,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.065,
+            "opacity": 0.09,
+            "heightPx": 244
+          },
+          {
+            "time": 4.192,
+            "opacity": 0.71,
+            "heightPx": 244
+          },
+          {
+            "time": 4.319,
+            "opacity": 0.94,
+            "heightPx": 244
+          },
+          {
+            "time": 4.446,
+            "opacity": 1,
+            "heightPx": 244
+          },
+          {
+            "time": 4.573,
+            "opacity": 1,
+            "heightPx": 244
+          },
+          {
+            "time": 5.589,
+            "opacity": 1,
+            "heightPx": 244
+          },
+          {
+            "time": 5.716,
+            "opacity": 1,
+            "heightPx": 244
+          },
+          {
+            "time": 5.843,
+            "opacity": 1,
+            "heightPx": 244
+          },
+          {
+            "time": 5.97,
+            "opacity": 0.98,
+            "heightPx": 244
+          },
+          {
+            "time": 6.097,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.224,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.351,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Remember the bad loan\" (4 words) is on screen 0.73 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Remember the bad loan",
+        "selector": "#c6",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 204.56,
+          "y": 931.31,
+          "width": 311.08,
+          "height": 70
+        },
+        "time": 6.105,
+        "words": 4,
+        "seconds": 0.731,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 5.843,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.97,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.097,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 6.224,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 6.351,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 6.478,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 6.605,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 6.733,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 6.86,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.987,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.114,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Yeah,\" (1 word) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Yeah,",
+        "selector": "#c8",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.13,
+          "y": 931.31,
+          "width": 163.75,
+          "height": 70
+        },
+        "time": 7.868,
+        "words": 1,
+        "seconds": 0.302,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 7.495,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.622,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.749,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.876,
+            "opacity": 0.76,
+            "heightPx": 70
+          },
+          {
+            "time": 8.003,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.13,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.257,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.384,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.511,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"that era is basically\" (4 words) is on screen 0.73 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "that era is basically",
+        "selector": "#c9",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.89,
+          "y": 931.31,
+          "width": 116.57999999999998,
+          "height": 70
+        },
+        "time": 8.273,
+        "words": 4,
+        "seconds": 0.73,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 8.003,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.13,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.257,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 8.384,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.511,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.638,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.765,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 8.892,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 9.019,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.146,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.273,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Today,\" (1 word) is on screen 0.33 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Today,",
+        "selector": "#c11",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 442.25,
+          "y": 931.31,
+          "width": 195.5,
+          "height": 70
+        },
+        "time": 10.138,
+        "words": 1,
+        "seconds": 0.333,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 9.781,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.908,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.035,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.162,
+            "opacity": 0.81,
+            "heightPx": 70
+          },
+          {
+            "time": 10.289,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 10.416,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 10.543,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.797,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"NPAs are at a\" (4 words) is on screen 0.77 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "NPAs are at a",
+        "selector": "#c13",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 355.45,
+          "y": 931.31,
+          "width": 154.09999999999997,
+          "height": 70
+        },
+        "time": 11.369,
+        "words": 4,
+        "seconds": 0.77,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 11.051,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.178,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.306,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.433,
+            "opacity": 0.86,
+            "heightPx": 70
+          },
+          {
+            "time": 11.56,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 11.687,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 11.814,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 11.941,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.068,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.195,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.322,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.449,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"10-year low,\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "10-year low,",
+        "selector": "#c14",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 363.95,
+          "y": 931.31,
+          "width": 222.34999999999997,
+          "height": 70
+        },
+        "time": 12.171,
+        "words": 3,
+        "seconds": 0.77,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 11.814,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.941,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.068,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.195,
+            "opacity": 0.54,
+            "heightPx": 70
+          },
+          {
+            "time": 12.322,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.449,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.576,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.703,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.83,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 12.957,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.084,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.211,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"A massive cleanup of the system\" (6 words) is on screen 1.50 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "A massive cleanup of the system",
+        "selector": "#b2i3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1144,
+          "y": 789.8,
+          "width": 467.54999999999995,
+          "height": 36
+        },
+        "time": 14.838,
+        "words": 6,
+        "seconds": 1.501,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 14.481,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.735,
+            "opacity": 0.09,
+            "heightPx": 36
+          },
+          {
+            "time": 14.862,
+            "opacity": 0.6,
+            "heightPx": 36
+          },
+          {
+            "time": 14.989,
+            "opacity": 0.91,
+            "heightPx": 36
+          },
+          {
+            "time": 15.116,
+            "opacity": 0.99,
+            "heightPx": 36
+          },
+          {
+            "time": 15.243,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 15.879,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 16.006,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 16.133,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 16.26,
+            "opacity": 0.83,
+            "heightPx": 36
+          },
+          {
+            "time": 16.387,
+            "opacity": 0.19,
+            "heightPx": 36
+          },
+          {
+            "time": 16.514,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.641,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"of the system.\" (3 words) is on screen 0.71 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "of the system.",
+        "selector": "#c17",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 334.38,
+          "y": 931.31,
+          "width": 59.56,
+          "height": 70
+        },
+        "time": 15.6,
+        "words": 3,
+        "seconds": 0.707,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 15.243,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.37,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.497,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.624,
+            "opacity": 0.69,
+            "heightPx": 70
+          },
+          {
+            "time": 15.752,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 15.879,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 16.006,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 16.133,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 16.26,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 16.387,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.514,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.641,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"But that's not even\" (4 words) is on screen 0.71 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "But that's not even",
+        "selector": "#c18",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 271.59,
+          "y": 931.31,
+          "width": 97.84999999999997,
+          "height": 70
+        },
+        "time": 16.768,
+        "words": 4,
+        "seconds": 0.706,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 16.387,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.514,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.641,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.768,
+            "opacity": 0.76,
+            "heightPx": 70
+          },
+          {
+            "time": 16.895,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.022,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.149,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.276,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.403,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.53,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.657,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.784,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"the exciting part.\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "the exciting part.",
+        "selector": "#c19",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 295.52,
+          "y": 931.31,
+          "width": 337.01,
+          "height": 70
+        },
+        "time": 17.538,
+        "words": 3,
+        "seconds": 0.77,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 17.276,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.403,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.53,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 17.657,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.784,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 17.911,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.038,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.165,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.292,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.419,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.546,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.673,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Credit demand is exploding.\" (4 words) is on screen 1.17 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Credit demand is exploding.",
+        "selector": "#c20",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 140.61,
+          "y": 931.31,
+          "width": 176.15999999999997,
+          "height": 70
+        },
+        "time": 18.403,
+        "words": 4,
+        "seconds": 1.167,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 18.038,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.165,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.292,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.419,
+            "opacity": 0.69,
+            "heightPx": 70
+          },
+          {
+            "time": 18.546,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.673,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 18.8,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 19.181,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 19.308,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 19.435,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 19.562,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 19.689,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.816,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.943,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"People are buying homes,\" (4 words) is on screen 0.97 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "People are buying homes,",
+        "selector": "#c21",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 171.78,
+          "y": 931.31,
+          "width": 195.13999999999996,
+          "height": 70
+        },
+        "time": 19.935,
+        "words": 4,
+        "seconds": 0.969,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 19.562,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.689,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.816,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.943,
+            "opacity": 0.81,
+            "heightPx": 70
+          },
+          {
+            "time": 20.07,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.198,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.325,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.452,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.579,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.706,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.833,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 20.96,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.087,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.214,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"cars,\" (1 word) is on screen 0.33 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "cars,",
+        "selector": "#c22",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 465.92,
+          "y": 931.31,
+          "width": 148.13999999999993,
+          "height": 70
+        },
+        "time": 20.968,
+        "words": 1,
+        "seconds": 0.333,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 20.706,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.96,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 21.087,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 21.214,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 21.341,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.468,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.595,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"We've seen close to\" (4 words) is on screen 0.77 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "We've seen close to",
+        "selector": "#c24",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 255.77,
+          "y": 931.31,
+          "width": 183.23,
+          "height": 70
+        },
+        "time": 23.667,
+        "words": 4,
+        "seconds": 0.77,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 23.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.627,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 23.754,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 23.881,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 24.008,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 24.135,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 24.262,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 24.389,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 24.516,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.644,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.771,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"And the biggest banks\" (4 words) is on screen 1.02 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "And the biggest banks",
+        "selector": "#c26",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 219.13,
+          "y": 931.31,
+          "width": 119.48000000000002,
+          "height": 70
+        },
+        "time": 26.295,
+        "words": 4,
+        "seconds": 1.016,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 25.914,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.041,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.168,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 26.295,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 26.422,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 26.549,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 26.676,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 26.803,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 26.93,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.057,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.184,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.311,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.438,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.565,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"like State Bank of\" (4 words) is on screen 0.89 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "like State Bank of",
+        "selector": "#c27",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 295.48,
+          "y": 931.31,
+          "width": 101.07,
+          "height": 70
+        },
+        "time": 27.311,
+        "words": 4,
+        "seconds": 0.889,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 26.93,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.057,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.184,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.311,
+            "opacity": 0.86,
+            "heightPx": 70
+          },
+          {
+            "time": 27.438,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.565,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.692,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.819,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 27.946,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 28.073,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 28.2,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.327,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.454,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"right?\" (1 word) is on screen 0.13 s (±0.06 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "right?",
+        "selector": "#c33",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 453.97,
+          "y": 931.31,
+          "width": 172.05999999999995,
+          "height": 70
+        },
+        "time": 35.441,
+        "words": 1,
+        "seconds": 0.127,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 35.06,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.187,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.314,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 35.441,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 35.568,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.695,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.822,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Here's the twist.\" (3 words) is on screen 0.89 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Here's the twist.",
+        "selector": "#c36",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 304.16,
+          "y": 931.31,
+          "width": 187.12,
+          "height": 70
+        },
+        "time": 37.854,
+        "words": 3,
+        "seconds": 0.89,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 37.473,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.6,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.727,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 37.854,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 37.981,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.109,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.236,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.363,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.49,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.617,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 38.744,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.871,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.998,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Everyone wants loans,\" (3 words) is on screen 1.02 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Everyone wants loans,",
+        "selector": "#c37",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 214.89,
+          "y": 931.31,
+          "width": 272.83,
+          "height": 70
+        },
+        "time": 39.379,
+        "words": 3,
+        "seconds": 1.016,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 38.998,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.252,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 39.379,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 39.506,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 39.633,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 39.76,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 39.887,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 40.014,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 40.141,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 40.268,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 40.395,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.522,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.649,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"but fewer people are\" (4 words) is on screen 0.89 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "but fewer people are",
+        "selector": "#c38",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 248.98,
+          "y": 931.31,
+          "width": 96.54999999999998,
+          "height": 70
+        },
+        "time": 40.903,
+        "words": 4,
+        "seconds": 0.889,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 40.522,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.649,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.776,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 40.903,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.03,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.157,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.284,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.411,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.538,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.665,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 41.792,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.919,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.046,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"parking money in savings\" (4 words) is on screen 0.76 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "parking money in savings",
+        "selector": "#c39",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 173.86,
+          "y": 931.31,
+          "width": 222.16999999999996,
+          "height": 70
+        },
+        "time": 41.919,
+        "words": 4,
+        "seconds": 0.763,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 41.538,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.665,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.792,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 41.919,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.046,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.173,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.3,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.427,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.555,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 42.682,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.809,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.936,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"pressure on their margins.\" (4 words) is on screen 1.14 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "pressure on their margins.",
+        "selector": "#c44",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 163.38,
+          "y": 931.31,
+          "width": 255.68,
+          "height": 70
+        },
+        "time": 47.89,
+        "words": 4,
+        "seconds": 1.143,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 47.509,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.636,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.763,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.89,
+            "opacity": 0.98,
+            "heightPx": 70
+          },
+          {
+            "time": 48.017,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.144,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.271,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.525,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.652,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.779,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 48.906,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 49.033,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.16,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.287,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"This is the real\" (4 words) is on screen 0.89 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "This is the real",
+        "selector": "#c45",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 333.7,
+          "y": 931.31,
+          "width": 126.44,
+          "height": 70
+        },
+        "time": 49.541,
+        "words": 4,
+        "seconds": 0.889,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 49.16,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.287,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.414,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.541,
+            "opacity": 0.62,
+            "heightPx": 70
+          },
+          {
+            "time": 49.668,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 49.795,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 49.922,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 50.049,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 50.176,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 50.303,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 50.43,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 50.557,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 50.684,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Not just growth,\" (3 words) is on screen 0.89 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Not just growth,",
+        "selector": "#c48",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 309.89,
+          "y": 931.31,
+          "width": 102.31,
+          "height": 70
+        },
+        "time": 54.368,
+        "words": 3,
+        "seconds": 0.889,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 53.987,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.114,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.241,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.368,
+            "opacity": 0.54,
+            "heightPx": 70
+          },
+          {
+            "time": 54.495,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 54.622,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 54.749,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 54.876,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 55.003,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 55.13,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 55.257,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.384,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.511,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"and Kotak Mahindra Bank\" (4 words) is on screen 1.02 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "and Kotak Mahindra Bank",
+        "selector": "#c53",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 176.61,
+          "y": 931.31,
+          "width": 107.98000000000002,
+          "height": 70
+        },
+        "time": 61.99,
+        "words": 4,
+        "seconds": 1.016,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 61.609,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.736,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.863,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 61.99,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.117,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.244,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.371,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.498,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.625,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.752,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 62.879,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 63.006,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 63.133,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 63.26,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"win this deposit war.\" (4 words) is on screen 1.02 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "win this deposit war.",
+        "selector": "#c55",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 245.16,
+          "y": 931.31,
+          "width": 103.95000000000002,
+          "height": 70
+        },
+        "time": 64.784,
+        "words": 4,
+        "seconds": 1.017,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 64.403,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 64.53,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 64.657,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 64.784,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 64.912,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.039,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.166,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.293,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.42,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.547,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.674,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 65.801,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 65.928,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 66.055,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"And if you're betting\" (4 words) is on screen 0.76 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "And if you're betting",
+        "selector": "#c60",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 247.25,
+          "y": 931.31,
+          "width": 119.48000000000002,
+          "height": 70
+        },
+        "time": 72.914,
+        "words": 4,
+        "seconds": 0.762,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 72.533,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.66,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.787,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.914,
+            "opacity": 0.86,
+            "heightPx": 70
+          },
+          {
+            "time": 73.041,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.168,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.295,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.422,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.549,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.676,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 73.803,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 73.931,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"on India's growth story,\" (4 words) is on screen 1.02 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "on India's growth story,",
+        "selector": "#c61",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 202.44,
+          "y": 931.31,
+          "width": 72.75999999999999,
+          "height": 70
+        },
+        "time": 73.676,
+        "words": 4,
+        "seconds": 1.017,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 73.295,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 73.422,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 73.549,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 73.676,
+            "opacity": 0.98,
+            "heightPx": 70
+          },
+          {
+            "time": 73.803,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 73.931,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.058,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.185,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.312,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.439,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.566,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.82,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.947,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"this is the backbone\" (4 words) is on screen 0.51 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "this is the backbone",
+        "selector": "#c62",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 253.83,
+          "y": 931.31,
+          "width": 110.05999999999997,
+          "height": 70
+        },
+        "time": 74.82,
+        "words": 4,
+        "seconds": 0.508,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 74.439,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.566,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.693,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 74.82,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 74.947,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.074,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.201,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.328,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 75.455,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 75.582,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"The backbone of India's growth story\" (6 words) is on screen 1.08 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "The backbone of India's growth story",
+        "selector": "#b9i2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1144,
+          "y": 642.36,
+          "width": 530.3800000000001,
+          "height": 36
+        },
+        "time": 75.074,
+        "words": 6,
+        "seconds": 1.079,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 74.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.82,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 74.947,
+            "opacity": 0.34,
+            "heightPx": 36
+          },
+          {
+            "time": 75.074,
+            "opacity": 0.81,
+            "heightPx": 36
+          },
+          {
+            "time": 75.201,
+            "opacity": 0.97,
+            "heightPx": 36
+          },
+          {
+            "time": 75.328,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 75.455,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 75.582,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 75.709,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 75.836,
+            "opacity": 0.93,
+            "heightPx": 36
+          },
+          {
+            "time": 75.963,
+            "opacity": 0.66,
+            "heightPx": 36
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"powering it.\" (2 words) is on screen 0.70 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "powering it.",
+        "selector": "#c63",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 368.64,
+          "y": 931.31,
+          "width": 271.49,
+          "height": 70
+        },
+        "time": 75.455,
+        "words": 2,
+        "seconds": 0.698,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 75.074,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 75.201,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 75.328,
+            "opacity": 0.45,
+            "heightPx": 70
+          },
+          {
+            "time": 75.455,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.582,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.709,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.836,
+            "opacity": 1,
+            "heightPx": 70
+          },
+          {
+            "time": 75.963,
+            "opacity": 1,
+            "heightPx": 70
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.12700000000000022,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

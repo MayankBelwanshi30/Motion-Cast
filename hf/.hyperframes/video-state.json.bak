@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "historyId": "f21c7abc-cf1c-452a-830e-595437c46b8a",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "assets/tick.wav": {
+      "hash": "8a946ad47ac5b13f90c18d54cebeb55659ec4d63843c6ba4373437cd53c63140",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\8a\\8a946ad47ac5b13f90c18d54cebeb55659ec4d63843c6ba4373437cd53c63140"
+    },
+    "assets/whoosh.wav": {
+      "hash": "e74b3885d61ec5d38a3c64466e0f2772e7d4e3cefb63dcb92014afbc416932bd",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\e7\\e74b3885d61ec5d38a3c64466e0f2772e7d4e3cefb63dcb92014afbc416932bd"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "75058abcce68afaa8efa4cec06c62ed21a34db230d2909a913b4a298cdfb27e7",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\75\\75058abcce68afaa8efa4cec06c62ed21a34db230d2909a913b4a298cdfb27e7"
+    },
+    "meta.json": {
+      "hash": "8ceacca7567b47e0bc0f94a089895662eff920695fc035209aae9ab03dfa9f50",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\8c\\8ceacca7567b47e0bc0f94a089895662eff920695fc035209aae9ab03dfa9f50"
+    },
+    "package.json": {
+      "hash": "346d2f3da82e38c2e1dd4d71153a11c5581f4cd4636ef8a6cae2c32945e8d27c",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\34\\346d2f3da82e38c2e1dd4d71153a11c5581f4cd4636ef8a6cae2c32945e8d27c"
+    },
+    "assets/avatar.mp4": {
+      "hash": "fbe1b7bdddc1ada246c2c35bc7216dc001c56566313b22e8848acc0ee75cf4a5",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\fb\\fbe1b7bdddc1ada246c2c35bc7216dc001c56566313b22e8848acc0ee75cf4a5"
+    },
+    "assets/music.m4a": {
+      "hash": "f09f79b0ed7e8b7da3509c5374ad5ae2c00cc2b1018e6402d5f2fb9a9880f0db",
+      "content": "C:\\Users\\mayan\\.cache\\hyperframes\\history\\f21c7abc-cf1c-452a-830e-595437c46b8a\\blobs\\f0\\f09f79b0ed7e8b7da3509c5374ad5ae2c00cc2b1018e6402d5f2fb9a9880f0db"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "fa950529-1627-4500-95d2-f922b090ddaf"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "e560591f-2e85-4e74-aae6-9006a1aa6173",
+        "scope": "project",
+        "report": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/.hyperframes/artifacts/checks/e560591f-2e85-4e74-aae6-9006a1aa6173.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797846614049,
+        "contentHash": "15efe2eb51f35bb8d3f8835bd51bc6f757c9b009e216d2fe6e06e028c1653b64",
+        "revision": null,
+        "inputFingerprint": "ea2346ed0a269ccb1540a5e0f446e10dc4f63e8ed81ee717f1b8894db82f9dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "fa950529-1627-4500-95d2-f922b090ddaf",
+        "scope": "project",
+        "report": "/Users/pradhumngupta/Desktop/Coding/Mayank/task3-motion-video/hf/.hyperframes/artifacts/checks/fa950529-1627-4500-95d2-f922b090ddaf.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797846629042,
+        "contentHash": "15efe2eb51f35bb8d3f8835bd51bc6f757c9b009e216d2fe6e06e028c1653b64",
+        "revision": null,
+        "inputFingerprint": "ea2346ed0a269ccb1540a5e0f446e10dc4f63e8ed81ee717f1b8894db82f9dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c010ec16-3795-43d9-bc9e-84e92acdd509",
+      "completedAt": 1797849544518,
+      "output": "D:\\Most\\Projects\\AI_Innovator\\TASK3\\out\\my_video.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": [
+      "07a35e17-9bdb-4768-9d25-6737acdc16a2",
+      "001ea289-9308-44d2-b7d7-9b9f36face57"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

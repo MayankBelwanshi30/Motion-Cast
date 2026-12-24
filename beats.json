@@ -1,0 +1,278 @@
+[
+ {
+  "at": "Everyone",
+  "until": "Remember",
+  "tone": "good",
+  "chapter": true,
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Indian banking"
+   },
+   {
+    "kind": "title",
+    "text": "Boring?",
+    "at": "boring"
+   },
+   {
+    "kind": "title",
+    "text": "One of the biggest <em>comebacks</em> in decades.",
+    "at": "biggest"
+   }
+  ]
+ },
+ {
+  "at": "Remember",
+  "until": "Today",
+  "tone": "good",
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Remember"
+   },
+   {
+    "kind": "arrow",
+    "from": "Bad-loan crisis",
+    "to": "Over.",
+    "to_at": "over"
+   }
+  ]
+ },
+ {
+  "at": "Today",
+  "until": "But",
+  "after": 9.5,
+  "tone": "good",
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Gross NPAs \u00b7 10-year low"
+   },
+   {
+    "kind": "stat",
+    "value": 2.8,
+    "dec": 1,
+    "unit": "%",
+    "at": "around"
+   },
+   {
+    "kind": "chart",
+    "points": [
+     11.2,
+     9.1,
+     8.2,
+     7.3,
+     5.8,
+     3.9,
+     2.8
+    ],
+    "at": "10-year"
+   },
+   {
+    "kind": "label",
+    "text": "A massive cleanup of the system",
+    "at": "massive"
+   }
+  ]
+ },
+ {
+  "at": "Credit",
+  "until": "And",
+  "after": 18,
+  "tone": "good",
+  "chapter": true,
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Credit demand is exploding"
+   },
+   {
+    "kind": "icons",
+    "cells": [
+     {
+      "icon": "home",
+      "text": "Homes",
+      "at": "homes"
+     },
+     {
+      "icon": "car",
+      "text": "Cars",
+      "at": "cars"
+     },
+     {
+      "icon": "biz",
+      "text": "Business",
+      "at": "businesses"
+     }
+    ]
+   },
+   {
+    "kind": "stat",
+    "value": 15,
+    "unit": "%",
+    "at": "15%"
+   },
+   {
+    "kind": "label",
+    "text": "Loan growth, close to",
+    "at": "15%"
+   }
+  ]
+ },
+ {
+  "at": "biggest",
+  "after": 26,
+  "until": "Sounds",
+  "tone": "good",
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Record profits, risk in check"
+   },
+   {
+    "kind": "chip",
+    "icon": "bank",
+    "text": "State Bank of India",
+    "at": "State"
+   },
+   {
+    "kind": "chip",
+    "icon": "bank",
+    "text": "ICICI Bank",
+    "at": "ICICI"
+   },
+   {
+    "kind": "chip",
+    "icon": "bank",
+    "text": "Axis Bank",
+    "at": "Axis"
+   },
+   {
+    "kind": "label",
+    "text": "Reporting record profits",
+    "at": "record"
+   }
+  ]
+ },
+ {
+  "at": "Sounds",
+  "until": "Everyone",
+  "after": 34,
+  "tone": "twist",
+  "chapter": true,
+  "items": [
+   {
+    "kind": "title",
+    "text": "Sounds perfect?",
+    "at": "Sounds"
+   },
+   {
+    "kind": "title",
+    "text": "Here's the <em>twist.</em>",
+    "at": "Here's"
+   }
+  ]
+ },
+ {
+  "at": "Everyone",
+  "after": 39,
+  "until": "This",
+  "tone": "twist",
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Loans vs savings"
+   },
+   {
+    "kind": "versus",
+    "a": "Loans",
+    "b": "Savings",
+    "b_at": "fewer"
+   },
+   {
+    "kind": "label",
+    "text": "Banks now compete hard for deposits",
+    "at": "competing"
+   },
+   {
+    "kind": "squeeze",
+    "text": "Net interest margin",
+    "at": "pressure"
+   }
+  ]
+ },
+ {
+  "at": "This",
+  "after": 49,
+  "until": "Not",
+  "tone": "twist",
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "The real battle to watch"
+   },
+   {
+    "kind": "title",
+    "text": "The <em>deposit</em> war.",
+    "at": "battle"
+   }
+  ]
+ },
+ {
+  "at": "Not",
+  "after": 54,
+  "until": "Bottom",
+  "tone": "verdict",
+  "chapter": true,
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "What matters next"
+   },
+   {
+    "kind": "title",
+    "text": "Cheapest, most <em>stable</em> deposits.",
+    "at": "cheapest"
+   },
+   {
+    "kind": "chip",
+    "icon": "shield",
+    "text": "ICICI Bank",
+    "at": "ICICI"
+   },
+   {
+    "kind": "chip",
+    "icon": "shield",
+    "text": "Kotak Mahindra Bank",
+    "at": "Kotak"
+   },
+   {
+    "kind": "label",
+    "text": "Better positioned to win",
+    "at": "better"
+   }
+  ]
+ },
+ {
+  "at": "Bottom",
+  "tone": "verdict",
+  "chapter": true,
+  "items": [
+   {
+    "kind": "kicker",
+    "text": "Bottom line"
+   },
+   {
+    "kind": "arrow",
+    "from": "Cleaning up",
+    "to": "Earning big",
+    "to_at": "earning"
+   },
+   {
+    "kind": "label",
+    "text": "The backbone of India's growth story",
+    "at": "betting"
+   }
+  ]
+ }
+]
