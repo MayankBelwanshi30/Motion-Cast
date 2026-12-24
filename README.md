@@ -151,7 +151,5 @@ For the vertical video, use `cd hf-port` instead.
 - Code-generated video compositions with HTML and GSAP
 - Designing one storyboard for multiple aspect ratios
 - Layered sound design: music, whooshes and ticks
-<<<<<<< HEAD
 - Building a reusable template for repeat video production
-=======
-- Building a reusable template for repeat video production
+
