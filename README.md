@@ -155,4 +155,3 @@ For the vertical video, use `cd hf-port` instead.
 - Building a reusable template for repeat video production
 =======
 - Building a reusable template for repeat video production
->>>>>>> eda7834 (Final)
