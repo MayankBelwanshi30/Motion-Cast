@@ -1,6 +1,5 @@
 
 # Task 3: Motion Design over an AI Avatar Voiceover
-=======
 ---
 ## Description
 Turns a plain talking-head avatar video into a finished **motion-graphics video** using **Python**, **Whisper** and **HyperFrames**. Every graphic and caption is timed to the **spoken word** it supports, so the visuals land exactly when the presenter says them.
